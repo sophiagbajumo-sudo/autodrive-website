@@ -9,7 +9,7 @@ const vehicles = [
     type: "Sedan",
     transmission: "Automatic",
     availability: "In Stock",
-    image: "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=800&q=80",
+    image: "images/camry.png",
     description: "Sport-tuned midsize sedan featuring leather interior, panoramic sunroof, and fuel-efficient 2.5L engine."
   },
   {
