@@ -21,7 +21,7 @@ const vehicles = [
     type: "SUV",
     transmission: "Automatic",
     availability: "In Stock",
-    image: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80",
+    image: "images/lexus.png",
     description: "Luxury crossover SUV combining bold F-Sport styling, premium audio, and all-wheel drive comfort."
   },
   {
@@ -33,7 +33,7 @@ const vehicles = [
     type: "Sedan",
     transmission: "Automatic",
     availability: "In Stock",
-    image: "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=80",
+    image: "images/bmw.png",
     description: "Executive sports sedan delivering sharp handling, turbocharged performance, and digital cockpit display."
   },
   {
@@ -45,7 +45,7 @@ const vehicles = [
     type: "SUV",
     transmission: "Automatic",
     availability: "Limited Stock",
-    image: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=800&q=80",
+    image: "images/mercedes.png",
     description: "Spacious midsize luxury SUV with voice assistant, 360-degree camera system, and refined cabin finishes."
   },
   {
@@ -57,7 +57,7 @@ const vehicles = [
     type: "Coupe",
     transmission: "Manual",
     availability: "In Stock",
-    image: "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&w=800&q=80",
+    image: "images/mustang.png",
     description: "Classic 5.0L V8 performance coupe with 6-speed manual gearbox and active valve exhaust."
   },
   {
@@ -69,7 +69,7 @@ const vehicles = [
     type: "Sedan",
     transmission: "Automatic",
     availability: "In Stock",
-    image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=800&q=80",
+    image: "images/honda.png",
     description: "Reliable and spacious executive sedan equipped with wireless Apple CarPlay and Honda Sensing safety suite."
   }
 ];
