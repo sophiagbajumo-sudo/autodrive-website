@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoDrive | Luxury & Reliable Automobiles</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Auto<span>Drive</span></a>
+
+      <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+      <nav class="main-nav" id="main-nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#cars">Cars</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <button id="fav-filter-btn" class="btn-outline" type="button">
+              Favourites (<span id="fav-count">0</span>)
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Banner Section -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <h1>Drive Your <span>Dream Car</span></h1>
+        <p>Experience luxury, performance, and unmatched comfort across our inspected collection of sedans, SUVs, and coupes.</p>
+        <div class="hero-actions">
+          <a href="#cars" class="btn-primary">Explore Cars &rarr;</a>
+          <a href="#contact" class="btn-secondary">Enquire Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cars / Inventory Section -->
+    <section id="cars" class="inventory-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Top Cars</h2>
+          <p>Browse, search, and filter our available showroom inventory.</p>
+        </div>
+
+        <!-- Search, Filter & Sort Controls -->
+        <div class="controls-bar">
+          <input type="text" id="search-input" placeholder="Search make, model, or keyword...">
+
+          <select id="type-filter">
+            <option value="all">All Types</option>
+            <option value="Sedan">Sedan</option>
+            <option value="SUV">SUV</option>
+            <option value="Coupe">Coupe</option>
+          </select>
+
+          <select id="transmission-filter">
+            <option value="all">All Transmissions</option>
+            <option value="Automatic">Automatic</option>
+            <option value="Manual">Manual</option>
+          </select>
+
+          <select id="sort-select">
+            <option value="default">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="year-desc">Year: Newest First</option>
+          </select>
+        </div>
+
+        <!-- Vehicle Cards Container -->
+        <div id="vehicle-grid" class="vehicle-grid"></div>
+        <p id="no-results" class="no-results hidden">No vehicles match your search or filters.</p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container about-grid">
+        <div class="about-text">
+          <h2>Why Choose AutoDrive?</h2>
+          <p>Founded to bring transparency and confidence to car buying, AutoDrive connects drivers with thoroughly inspected, high-performance vehicles.</p>
+          <ul class="values-list">
+            <li><strong>150-Point Inspection:</strong> Every vehicle is certified by master technicians.</li>
+            <li><strong>Transparent Pricing:</strong> Zero hidden dealership fees on any listing.</li>
+            <li><strong>Flexible Trade-Ins:</strong> Fair market valuations for your current vehicle.</li>
+          </ul>
+        </div>
+        <div class="about-stats">
+          <article class="stat-card">
+            <h3>500+</h3>
+            <p>Vehicles Delivered</p>
+          </article>
+          <article class="stat-card">
+            <h3>100%</h3>
+            <p>Verified History</p>
+          </article>
+          <article class="stat-card">
+            <h3>24/7</h3>
+            <p>Customer Support</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Vehicle Enquiry Section -->
+    <section id="contact" class="contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Send an Enquiry</h2>
+          <p>Interested in a test drive or pricing breakdown? Fill out the form and our sales advisor will reach out.</p>
+          <div class="info-item">
+            <strong>Showroom Address:</strong>
+            <p>14 Admiralty Way, Lekki Phase 1, Lagos</p>
+          </div>
+          <div class="info-item">
+            <strong>Phone &amp; Email:</strong>
+            <p>+234 800 288 6374 | sales@autodrive.example.com</p>
+          </div>
+          <div class="info-item">
+            <strong>Opening Hours:</strong>
+            <p>Mon – Sat: 8:00 AM – 6:00 PM</p>
+          </div>
+        </div>
+
+        <form id="enquiry-form" class="enquiry-form">
+          <div class="form-group">
+            <label for="full-name">Full Name *</label>
+            <input type="text" id="full-name" placeholder="e.g. Yahaya Aminu">
+            <small class="error-msg" id="name-error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" placeholder="e.g. name@example.com">
+            <small class="error-msg" id="email-error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" placeholder="e.g. 08012345678">
+            <small class="error-msg" id="phone-error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="selected-vehicle">Selected Vehicle *</label>
+            <select id="selected-vehicle">
+              <option value="">-- Choose a vehicle --</option>
+            </select>
+            <small class="error-msg" id="vehicle-error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" rows="4" placeholder="Ask about availability, inspection, or financing..."></textarea>
+            <small class="error-msg" id="message-error"></small>
+          </div>
+
+          <button type="submit" class="btn-primary btn-full">Submit Enquiry</button>
+          <div id="form-feedback" class="form-feedback hidden"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Vehicle Details Modal -->
+  <div id="vehicle-modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a href="#home" class="logo">Auto<span>Drive</span></a>
+      <p>Your trusted partner for luxury and reliable automobiles.</p>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#cars">Inventory</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Enquiry</a></li>
+      </ul>
+      <p class="copyright">&copy; 2026 AutoDrive Motors. Frontend Project Defence Demo.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
